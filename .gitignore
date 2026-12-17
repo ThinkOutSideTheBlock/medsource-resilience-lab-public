@@ -1,0 +1,31 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments and editable-install metadata
+.venv/
+venv/
+.env
+.env.*
+*.egg-info/
+
+# Build and local artifacts
+build/
+dist/
+outputs/
+*.log
+*.lp
+*.mps
+
+# Operating-system/editor noise
+.DS_Store
+Thumbs.db
+
+# Windows attachment/download metadata sidecars
+*:Zone.Identifier

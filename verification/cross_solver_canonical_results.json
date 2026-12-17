@@ -1,0 +1,118 @@
+{
+  "cross_solver": "cbc",
+  "cross_solver_results": {
+    "policies": {
+      "B1_nominal_cost_led": {
+        "expected_emergency_usage": 0.0,
+        "expected_fill_rate": 0.8596857142857143,
+        "expected_shortage_units": 9.822000000000003,
+        "expected_total_cost": 147.2204,
+        "shortage_scenario_probability": 0.28277812,
+        "worst_case_shortage_units": 70.0,
+        "worst_case_total_cost": 573.6
+      },
+      "B2_mean_availability_EV": {
+        "expected_emergency_usage": 0.0,
+        "expected_fill_rate": 0.8896287824553412,
+        "expected_shortage_units": 7.72598522812612,
+        "expected_total_cost": 134.91815837688284,
+        "shortage_scenario_probability": 0.28277812,
+        "worst_case_shortage_units": 70.0,
+        "worst_case_total_cost": 575.96986178
+      },
+      "B3_geographic_rule": {
+        "expected_emergency_usage": 0.0,
+        "expected_fill_rate": 0.8644742857142858,
+        "expected_shortage_units": 9.4868,
+        "expected_total_cost": 145.21895999999998,
+        "shortage_scenario_probability": 0.28277812,
+        "worst_case_shortage_units": 70.0,
+        "worst_case_total_cost": 573.68
+      },
+      "B4_stochastic_no_emergency": {
+        "expected_emergency_usage": 0.0,
+        "expected_fill_rate": 0.9719600952068571,
+        "expected_shortage_units": 1.9627933355200005,
+        "expected_total_cost": 107.4331372890816,
+        "shortage_scenario_probability": 0.097071626352,
+        "worst_case_shortage_units": 70.0,
+        "worst_case_total_cost": 587.845
+      },
+      "B5_full_stochastic": {
+        "expected_emergency_usage": 2.2490947680000004,
+        "expected_fill_rate": 0.9901865251428571,
+        "expected_shortage_units": 0.6869432400000002,
+        "expected_total_cost": 103.403319726144,
+        "shortage_scenario_probability": 0.021133377600000006,
+        "worst_case_shortage_units": 55.0,
+        "worst_case_total_cost": 502.875
+      }
+    },
+    "scenario_count": 32,
+    "solver": "cbc",
+    "value_of_emergency": 4.029817562937595,
+    "vss": 31.514838650738838
+  },
+  "highs": {
+    "policies": {
+      "B1_nominal_cost_led": {
+        "expected_emergency_usage": 0.0,
+        "expected_fill_rate": 0.8596857142857143,
+        "expected_shortage_units": 9.822000000000003,
+        "expected_total_cost": 147.2204,
+        "shortage_scenario_probability": 0.28277812,
+        "worst_case_shortage_units": 70.0,
+        "worst_case_total_cost": 573.6
+      },
+      "B2_mean_availability_EV": {
+        "expected_emergency_usage": 0.0,
+        "expected_fill_rate": 0.8896287828571429,
+        "expected_shortage_units": 7.725985200000002,
+        "expected_total_cost": 134.91815821180086,
+        "shortage_scenario_probability": 0.28277812,
+        "worst_case_shortage_units": 70.0,
+        "worst_case_total_cost": 575.9698618118008
+      },
+      "B3_geographic_rule": {
+        "expected_emergency_usage": 0.0,
+        "expected_fill_rate": 0.8644742857142858,
+        "expected_shortage_units": 9.4868,
+        "expected_total_cost": 145.21895999999998,
+        "shortage_scenario_probability": 0.28277812,
+        "worst_case_shortage_units": 70.0,
+        "worst_case_total_cost": 573.68
+      },
+      "B4_stochastic_no_emergency": {
+        "expected_emergency_usage": 0.0,
+        "expected_fill_rate": 0.9719600952068571,
+        "expected_shortage_units": 1.9627933355200005,
+        "expected_total_cost": 107.4331372890816,
+        "shortage_scenario_probability": 0.097071626352,
+        "worst_case_shortage_units": 70.0,
+        "worst_case_total_cost": 587.845
+      },
+      "B5_full_stochastic": {
+        "expected_emergency_usage": 2.2490947680000004,
+        "expected_fill_rate": 0.9901865251428571,
+        "expected_shortage_units": 0.6869432400000002,
+        "expected_total_cost": 103.403319726144,
+        "shortage_scenario_probability": 0.021133377600000006,
+        "worst_case_shortage_units": 55.0,
+        "worst_case_total_cost": 502.875
+      }
+    },
+    "scenario_count": 32,
+    "solver": "highs",
+    "value_of_emergency": 4.029817562937595,
+    "vss": 31.514838485656853
+  },
+  "maximum_absolute_metric_difference": 1.6508198541487218e-07,
+  "note": "Cost/value tolerance accounts for the observed six-decimal B2 primal-value serialization on the current CBC/Pyomo shell path. Service metrics retain the stricter tolerance. Model feasibility and objective-reconstruction checks are separate and remain mandatory.",
+  "reference_solver": "highs",
+  "tolerances": {
+    "cost_and_value_metrics_absolute": 5e-07,
+    "relative": 0.0,
+    "service_metrics_absolute": 1e-07
+  },
+  "validation": "PASS"
+}

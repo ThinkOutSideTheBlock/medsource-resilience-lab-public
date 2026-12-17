@@ -1,0 +1,90 @@
+{
+  "project": "MedSource Resilience Lab",
+  "record_version": "1.0",
+  "record_type": "reproducibility_and_packaging_verification",
+  "status": "PASS",
+  "verified_on": "2026-12-17",
+  "scope": {
+    "model": "Risk-neutral two-stage stochastic linear program",
+    "case_data": "Synthetic and normalized; not empirically calibrated",
+    "canonical_scenarios": {
+      "primitive_event_combinations": 128,
+      "aggregated_availability_vectors": 32
+    }
+  },
+  "verification_environment": {
+    "platform": "WSL/Linux",
+    "python": "3.13.5",
+    "declared_python_support": ">=3.11,<3.14",
+    "packages": {
+      "pyomo": "6.11.0",
+      "highspy": "1.16.1",
+      "numpy": "2.5.5",
+      "scipy": "1.18.1",
+      "pytest": "9.2.0"
+    },
+    "solvers": {
+      "HiGHS": "available through highspy 1.16.1",
+      "CBC": "2.10.11"
+    }
+  },
+  "automated_tests": {
+    "status": "PASS",
+    "passed": 38,
+    "skipped": 0,
+    "failed": 0
+  },
+  "cross_solver_validation": {
+    "status": "PASS",
+    "solvers": [
+      "HiGHS",
+      "CBC"
+    ],
+    "maximum_absolute_difference_across_compared_metrics": 1.65081985415e-07,
+    "absolute_tolerances": {
+      "cost_and_value_metrics": 5e-07,
+      "service_metrics": 1e-07
+    },
+    "relative_tolerance": 0.0,
+    "note": "These tolerances apply only to cross-solver metric comparison; model feasibility and objective-reconstruction tolerances remain separate."
+  },
+  "repeated_run_check": {
+    "status": "PASS",
+    "runs": 2,
+    "outputs_byte_for_byte_identical": true,
+    "output_files": [
+      "policy_suite.json",
+      "policy_metrics.csv",
+      "policy_decisions.csv",
+      "policy_scenario_results.csv"
+    ]
+  },
+  "clean_environment_check": {
+    "status": "PASS",
+    "installation_extras": [
+      "solver",
+      "test",
+      "validation"
+    ],
+    "dependency_consistency": "No broken requirements found",
+    "highs_available": true,
+    "cbc_available": true,
+    "tests_passed": 38,
+    "tests_skipped": 0,
+    "outputs_byte_for_byte_identical_to_baseline": true
+  },
+  "wheel_check": {
+    "status": "PASS",
+    "distribution": "medsource_resilience_lab-0.1.0-py3-none-any.whl",
+    "installed_in_separate_virtual_environment": true,
+    "package_imported_from_site_packages": true,
+    "executed_outside_source_checkout": true,
+    "dependency_consistency": "No broken requirements found",
+    "outputs_byte_for_byte_identical_to_canonical_baseline": true
+  },
+  "interpretation_limits": [
+    "Reproducibility was verified in the stated WSL/Linux and Python 3.13.5 environment; this does not establish compatibility with every operating system or every Python version in the declared range.",
+    "The canonical case uses synthetic normalized inputs and is not empirical validation of a real pharmaceutical procurement system.",
+    "The wheel and output checks establish packaging and computational repeatability, not scientific novelty or external validity."
+  ]
+}
