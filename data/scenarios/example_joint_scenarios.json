@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "supplier_ids": ["S1", "S2", "S3", "S4", "S5"],
+  "scenario_source": {
+    "type": "provided_joint_scenarios",
+    "description": "Illustrative externally supplied joint-scenario file used only to test ID alignment and direct scenario ingestion. These probabilities and availability states are synthetic examples and are not estimates.",
+    "scenarios": [
+      {
+        "scenario_id": "J_ALL_AVAILABLE",
+        "probability": 0.70,
+        "availability_by_supplier": {"S1": 1.0, "S2": 1.0, "S3": 1.0, "S4": 1.0, "S5": 1.0}
+      },
+      {
+        "scenario_id": "J_REGION_A_OUTAGE",
+        "probability": 0.20,
+        "availability_by_supplier": {"S1": 0.0, "S2": 0.0, "S3": 1.0, "S4": 1.0, "S5": 1.0}
+      },
+      {
+        "scenario_id": "J_PARTIAL_CAPACITY",
+        "probability": 0.10,
+        "availability_by_supplier": {"S1": 0.5, "S2": 1.0, "S3": 0.0, "S4": 1.0, "S5": 0.5}
+      }
+    ]
+  }
+}
